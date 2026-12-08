@@ -2,7 +2,7 @@
 # https://github.com/zopefoundation/meta/tree/master/src/zope/meta/pure-python
 [meta]
 template = "pure-python"
-commit-id = "f63da99d"
+commit-id = "90a04139"
 
 [python]
 with-pypy = false
@@ -35,3 +35,6 @@ additional-config = [
     "    src/zope/app/catalog/keyword.py: F401",
     "    src/zope/app/catalog/text.py: F401",
     ]
+
+[pypi]
+trusted-publishing = true
